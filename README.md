@@ -177,3 +177,5 @@ If reviews take too long, people will work around them. Speed is a security cont
 - [Cloud Security Alliance STAR and CAIQ](https://cloudsecurityalliance.org/star/) and the [Shared Assessments SIG](https://sharedassessments.org/sig/), standard questionnaires
 
 The tiers, timings and checklists are my own starting points. Adjust them to your risk and have counsel review contract terms.
+
+Product and company names belong to their owners. This project isn't affiliated with or endorsed by them.
